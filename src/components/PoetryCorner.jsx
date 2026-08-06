@@ -123,10 +123,10 @@ export default function PoetryCorner() {
   };
 
   return (
-    <div style={{ display: 'grid', gridTemplateColumns: '320px 1fr', gap: '20px' }}>
+    <div className="poetry-grid">
       
       {/* LEFT: Poem List Sidebar */}
-      <div className="glass-panel" style={{ padding: '20px', display: 'flex', flexDirection: 'column', gap: '16px', maxHeight: '720px' }}>
+      <div className="glass-panel" style={{ padding: '20px', display: 'flex', flexDirection: 'column', gap: '16px', maxHeight: '480px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <div>
             <span className="badge-gold" style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>

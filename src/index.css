@@ -76,7 +76,6 @@ body {
   100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
 }
 
-/* Generate 20 unique float animations with different horizontal paths */
 .fe-1  { left: 3%;   animation-duration: 18s; animation-delay: 0s;    font-size: 1.4rem; }
 .fe-2  { left: 8%;   animation-duration: 24s; animation-delay: 2s;    font-size: 2rem; }
 .fe-3  { left: 15%;  animation-duration: 20s; animation-delay: 5s;    font-size: 1.2rem; }
@@ -94,7 +93,7 @@ body {
 .fe-15 { left: 25%;  animation-duration: 14s; animation-delay: 11s;   font-size: 1.1rem; }
 .fe-16 { left: 42%;  animation-duration: 27s; animation-delay: 4.5s;  font-size: 1.8rem; }
 .fe-17 { left: 58%;  animation-duration: 20s; animation-delay: 12s;   font-size: 1.5rem; }
-.fe-18 { left: 74%;  animation-duration: 18s; animation-delay: 2.5s;  font-size: 2.1rem; }
+.fe-18 { left: 74%;  animation-duration: 28s; animation-delay: 2.5s;  font-size: 2.1rem; }
 .fe-19 { left: 88%;  animation-duration: 23s; animation-delay: 7.5s;  font-size: 1.3rem; }
 .fe-20 { left: 50%;  animation-duration: 32s; animation-delay: 0s;    font-size: 1.9rem; }
 
@@ -377,11 +376,25 @@ body {
    ============================================================ */
 .scheduler-grid {
   display: grid;
-  grid-template-columns: 1fr 320px;
+  grid-template-columns: 1fr 340px;
   gap: 20px;
 }
 @media (max-width: 900px) {
   .scheduler-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   POETRY CORNER GRID (RESPONSIVE)
+   ============================================================ */
+.poetry-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 20px;
+}
+@media (max-width: 900px) {
+  .poetry-grid {
     grid-template-columns: 1fr;
   }
 }
@@ -393,6 +406,11 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 20px;
+}
+@media (max-width: 480px) {
+  .tree-cards-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ============================================================
@@ -440,10 +458,22 @@ body {
 }
 
 /* ============================================================
-   MEDIA QUERIES – GLOBAL
+   MEDIA QUERIES – GLOBAL (TABLET & MOBILE)
    ============================================================ */
-@media (max-width: 640px) {
-  .app-wrapper { padding: 10px; }
-  .tab-button { padding: 8px 12px; font-size: 0.8rem; }
+@media (max-width: 768px) {
+  .app-wrapper { padding: 8px; }
+  .glass-panel { padding: 18px !important; }
+  .tab-button { padding: 8px 12px; font-size: 0.82rem; }
   .btn-primary, .btn-gold { padding: 10px 16px; font-size: 0.85rem; }
+  h1 { font-size: 1.35rem !important; }
+  h2 { font-size: 1.2rem !important; }
+}
+
+@media (max-width: 480px) {
+  .app-wrapper { padding: 4px; }
+  .glass-panel { padding: 14px !important; border-radius: 14px; }
+  .tab-button { padding: 7px 10px; font-size: 0.78rem; }
+  .btn-primary, .btn-gold, .btn-secondary { padding: 8px 12px; font-size: 0.8rem; }
+  h1 { font-size: 1.2rem !important; }
+  h2 { font-size: 1.1rem !important; }
 }

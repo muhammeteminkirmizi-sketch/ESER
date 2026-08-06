@@ -27,10 +27,10 @@ export default function Scheduler24Hour({ slices, setSlices }) {
   const [currentActiveSlice, setCurrentActiveSlice] = useState(null);
   const [formData, setFormData] = useState({ id: '', startHour: 8, endHour: 10, label: '', category: 'Ders', color: '#00f0ff', notes: '' });
 
-  const CX = 240; // center x
-  const CY = 240; // center y
-  const R_OUT = 200; // outer radius
-  const R_IN  = 100; // inner radius (donut hole)
+  const CX = 280; // center x
+  const CY = 280; // center y
+  const R_OUT = 235; // outer radius
+  const R_IN  = 115; // inner radius (donut hole)
 
   /* ── Clock Update ── */
   useEffect(() => {
@@ -120,7 +120,7 @@ export default function Scheduler24Hour({ slices, setSlices }) {
     acc[s.category] = (acc[s.category] || 0) + d; return acc;
   }, {});
 
-  const svgSize = 480;
+  const svgSize = 560;
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
@@ -164,7 +164,7 @@ export default function Scheduler24Hour({ slices, setSlices }) {
           <svg
             viewBox={`0 0 ${svgSize} ${svgSize}`}
             width="100%"
-            style={{ maxWidth: '520px', filter: 'drop-shadow(0 0 30px rgba(0,0,0,0.6))' }}
+            style={{ maxWidth: '640px', filter: 'drop-shadow(0 0 35px rgba(0,0,0,0.65))' }}
           >
             <defs>
               <filter id="glowSlice" x="-30%" y="-30%" width="160%" height="160%">
